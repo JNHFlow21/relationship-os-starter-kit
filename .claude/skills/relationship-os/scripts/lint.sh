@@ -1,0 +1,1 @@
+../../../../.project/skills/relationship-os/scripts/lint.sh

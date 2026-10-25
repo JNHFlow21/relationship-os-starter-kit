@@ -25,7 +25,7 @@
 你现在是我的 Relationship OS Starter Kit 安装助手。请把这个 GitHub 仓库安装成一个可以直接用于 Obsidian 和 AI Agent 的个人 CRM 项目。
 
 仓库地址：
-https://github.com/JNHFlow21/relationship-os-starter-kit.git
+https://github.com/risingjerry/relationship-os-starter-kit.git
 
 安装目标：
 1. 如果我还没有克隆仓库，请先问我希望安装到哪个本地目录；如果我没有指定，默认安装到当前用户目录下的 relationship_os 文件夹。
@@ -33,12 +33,12 @@ https://github.com/JNHFlow21/relationship-os-starter-kit.git
 3. 阅读 README.md、PROJECT.md、AGENTS.md，理解这个项目的规则。
 4. 判断当前系统是 macOS、Linux 还是 Windows。
 5. 如果是 macOS 或 Linux，运行：
-   git clone https://github.com/JNHFlow21/relationship-os-starter-kit.git relationship_os
+   git clone https://github.com/risingjerry/relationship-os-starter-kit.git relationship_os
    cd relationship_os
    bash scripts/install-links.sh
    bash scripts/lint.sh
 6. 如果是 Windows PowerShell，运行：
-   git clone https://github.com/JNHFlow21/relationship-os-starter-kit.git relationship_os
+   git clone https://github.com/risingjerry/relationship-os-starter-kit.git relationship_os
    Set-Location relationship_os
    pwsh -File .\scripts\install-links.ps1
    如果当前环境有 bash，再运行 bash scripts/lint.sh；如果没有 bash，请做等价检查：确认 PROJECT.md、people/我.md、index.md、log.md、.project/skills/relationship-os/SKILL.md 和各 agent skill 入口都存在。
@@ -134,7 +134,7 @@ https://github.com/JNHFlow21/relationship-os-starter-kit.git
 如果你不想通过 AI 安装，也可以手动执行：
 
 ```bash
-git clone https://github.com/JNHFlow21/relationship-os-starter-kit.git relationship_os
+git clone https://github.com/risingjerry/relationship-os-starter-kit.git relationship_os
 cd relationship_os
 bash scripts/install-links.sh
 bash scripts/lint.sh
